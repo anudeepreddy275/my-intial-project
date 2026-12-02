@@ -72,6 +72,3 @@ GitHub Repository
 
 https://github.com/anudeepreddy275/my-intial-project
 
----
-
-Note: This is a beginner-level educational project. It uses a simple in-memory balance and is not connected to a real banking system.
